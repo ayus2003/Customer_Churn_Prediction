@@ -3,7 +3,7 @@ Intern Name: Ayush Satishrao Chakole
 Institute: TechnoSignia Software Training Institute
 
 GitHub Repository URL:
-https://github.com/ayush-chakole/Customer_Churn_Prediction
+https://github.com/ayus2003/Customer_Churn_Prediction
 
 Repository Checklist (Task 6):
 - [x] Complete_Project/ uploaded with clean folder structure (data/, notebooks/, src/, models/, reports/, presentation/)
